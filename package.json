@@ -1,0 +1,21 @@
+{
+  "name": "cwv",
+  "version": "1.0.0",
+  "main": "node --max-old-space-size=2048 server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "type": "module",
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "axios": "^1.11.0",
+    "chrome-launcher": "^1.2.0",
+    "exceljs": "^4.4.0",
+    "express": "^5.1.0",
+    "json2csv": "^6.0.0-alpha.2",
+    "lighthouse": "^12.8.1"
+  }
+}
